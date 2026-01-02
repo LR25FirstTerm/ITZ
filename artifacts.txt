@@ -1,0 +1,10 @@
+shield
+sword
+diamond
+totem
+shield
+totem
+sword
+diamond
+gold
+poison
